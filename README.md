@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 77,034 · **Forks**: 6,901 · **Open issues**: 321 · **Contributors**: 205
+- **Stars**: 77,834 · **Forks**: 6,988 · **Open issues**: 331 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 941 · **Open PRs**: 5 · **Closed issues**: 317 · **Open issues**: 4 · **Commits**: 1664
+- **Releases**: 89 · **Merged PRs**: 941 · **Open PRs**: 24 · **Closed issues**: 317 · **Open issues**: 14 · **Commits**: 1664
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 33 | 238 | 2 | 31 | 1 | 227 |
-| last60d | 2026-09-30 | 43 | 366 | 4 | 49 | 2 | 346 |
-| 90d | 2026-08-31 | 48 | 435 | 5 | 62 | 2 | 461 |
-| last180d | 2026-06-02 | 75 | 752 | 5 | 195 | 4 | 905 |
-| 360d | 2025-12-04 | 89 | 940 | 5 | 317 | 4 | 1432 |
-| last720d | 2024-12-09 | 89 | 940 | 5 | 317 | 4 | 1664 |
+| 30d | 2026-10-31 | 33 | 236 | 21 | 31 | 10 | 227 |
+| last60d | 2026-10-01 | 43 | 364 | 23 | 49 | 12 | 346 |
+| 90d | 2026-09-01 | 47 | 428 | 24 | 62 | 12 | 461 |
+| last180d | 2026-06-03 | 75 | 751 | 24 | 195 | 14 | 905 |
+| 360d | 2025-12-05 | 89 | 940 | 24 | 317 | 14 | 1432 |
+| last720d | 2024-12-10 | 89 | 940 | 24 | 317 | 14 | 1664 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for last30days-skill lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:01:28Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:48:21Z._
