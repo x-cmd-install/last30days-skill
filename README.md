@@ -14,19 +14,19 @@ x install last30days-skill
 
 ## Code insight
 
-Total: **324,438** lines of code across **719** files in the top 5 languages.
+Total: **325,527** lines of code across **729** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 267,351 | 12,410 | 43,136 | 598 |
+| Python | 268,392 | 12,426 | 43,321 | 608 |
 | Json | 41,018 | 0 | 0 | 62 |
-| Go | 6,362 | 432 | 533 | 36 |
-| Rust | 4,188 | 44 | 339 | 11 |
+| Go | 6,381 | 432 | 536 | 36 |
+| Rust | 4,217 | 44 | 341 | 11 |
 | JavaScript | 3,199 | 79 | 43 | 12 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.7 / 10**
+Overall score: **7.8 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.8.1` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 77,834 · **Forks**: 6,988 · **Open issues**: 331 · **Contributors**: 205
+- **Stars**: 78,778 · **Forks**: 7,124 · **Open issues**: 354 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 941 · **Open PRs**: 24 · **Closed issues**: 317 · **Open issues**: 14 · **Commits**: 1664
+- **Releases**: 89 · **Merged PRs**: 976 · **Open PRs**: 61 · **Closed issues**: 331 · **Open issues**: 23 · **Commits**: 1699
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 33 | 236 | 21 | 31 | 10 | 227 |
-| last60d | 2026-10-01 | 43 | 364 | 23 | 49 | 12 | 346 |
-| 90d | 2026-09-01 | 47 | 428 | 24 | 62 | 12 | 461 |
-| last180d | 2026-06-03 | 75 | 751 | 24 | 195 | 14 | 905 |
-| 360d | 2025-12-05 | 89 | 940 | 24 | 317 | 14 | 1432 |
-| last720d | 2024-12-10 | 89 | 940 | 24 | 317 | 14 | 1664 |
+| 30d | 2026-11-01 | 33 | 265 | 58 | 44 | 19 | 262 |
+| last60d | 2026-10-02 | 42 | 399 | 60 | 62 | 21 | 381 |
+| 90d | 2026-09-02 | 46 | 462 | 61 | 76 | 21 | 496 |
+| last180d | 2026-06-04 | 75 | 786 | 61 | 209 | 23 | 940 |
+| 360d | 2025-12-06 | 89 | 975 | 61 | 331 | 23 | 1467 |
+| last720d | 2024-12-11 | 89 | 975 | 61 | 331 | 23 | 1699 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for last30days-skill lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:48:21Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:59:12Z._
