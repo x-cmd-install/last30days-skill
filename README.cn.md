@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 [![x-cmd/install — last30days-skill Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/last30days-skill.svg?lang=zh)](https://x-cmd.com/install/last30days-skill)
 
@@ -14,19 +14,19 @@ x install last30days-skill
 
 ## 代码洞察
 
-合计: **325,527** 行代码（覆盖前 5 种语言、共 **729** 个文件）。
+合计: **327,973** 行代码（覆盖前 5 种语言、共 **733** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 268,392 | 12,426 | 43,321 | 608 |
+| Python | 270,836 | 12,479 | 43,643 | 612 |
 | Json | 41,018 | 0 | 0 | 62 |
 | Go | 6,381 | 432 | 536 | 36 |
-| Rust | 4,217 | 44 | 341 | 11 |
+| Rust | 4,219 | 44 | 341 | 11 |
 | JavaScript | 3,199 | 79 | 43 | 12 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.8 / 10**
+总评分: **7.7 / 10**
 
 评分最低的几项:
 
@@ -41,43 +41,43 @@ x install last30days-skill
 
 ## 发布
 
-- **最新版本**: `v4.8.1` (2026-11-28)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v4.9.0` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 78,778 · **Fork**: 7,124 · **开放 issue**: 354 · **贡献者**: 209
+- **Star**: 79,555 · **Fork**: 7,264 · **开放 issue**: 327 · **贡献者**: 213
 
 ## 累计统计
 
-- **发布数**: 89 · **已合并 PR**: 976 · **开放 PR**: 61 · **已关闭 issue**: 331 · **开放 issue**: 23 · **提交数**: 1699
+- **发布数**: 90 · **已合并 PR**: 986 · **开放 PR**: 23 · **已关闭 issue**: 321 · **开放 issue**: 6 · **提交数**: 1721
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 33 | 265 | 58 | 44 | 19 | 262 |
-| last60d | 2026-10-02 | 42 | 399 | 60 | 62 | 21 | 381 |
-| 90d | 2026-09-02 | 46 | 462 | 61 | 76 | 21 | 496 |
-| last180d | 2026-06-04 | 75 | 786 | 61 | 209 | 23 | 940 |
-| 360d | 2025-12-06 | 89 | 975 | 61 | 331 | 23 | 1467 |
-| last720d | 2024-12-11 | 89 | 975 | 61 | 331 | 23 | 1699 |
+| 30d | 2026-11-02 | 34 | 274 | 20 | 34 | 2 | 273 |
+| last60d | 2026-10-03 | 43 | 408 | 22 | 51 | 4 | 392 |
+| 90d | 2026-09-03 | 47 | 471 | 23 | 65 | 4 | 507 |
+| last180d | 2026-06-05 | 76 | 793 | 23 | 198 | 6 | 951 |
+| 360d | 2025-12-07 | 90 | 985 | 23 | 321 | 6 | 1478 |
+| last720d | 2024-12-12 | 90 | 985 | 23 | 321 | 6 | 1721 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [last30days-core-darwin-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-core-darwin-amd64) | 2.2 MiB | `native/darwin/x64` |
-| [last30days-core-darwin-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-core-darwin-arm64) | 2.0 MiB | `native/darwin/arm64` |
-| [last30days-core-linux-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-core-linux-amd64) | 2.5 MiB | `native/linux/x64` |
-| [last30days-core-linux-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-core-linux-arm64) | 2.1 MiB | `native/linux/arm64` |
-| [last30days-core-SHA256SUMS.txt](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-core-SHA256SUMS.txt) | 478 B | `other` |
-| [last30days-core-windows-amd64.exe](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-core-windows-amd64.exe) | 2.3 MiB | `native/win/x64` |
-| [last30days-pp-mcp-darwin-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-pp-mcp-darwin-amd64.mcpb) | 6.3 MiB | `native/darwin/x64` |
-| [last30days-pp-mcp-darwin-arm64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-pp-mcp-darwin-arm64.mcpb) | 6.0 MiB | `native/darwin/arm64` |
-| [last30days-pp-mcp-linux-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days-pp-mcp-linux-amd64.mcpb) | 6.1 MiB | `native/linux/x64` |
-| [last30days.skill](https://github.com/mvanhorn/last30days-skill/releases/download/v4.8.1/last30days.skill) | 1.5 MiB | `other` |
+| [last30days-core-darwin-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-darwin-amd64) | 2.2 MiB | `native/darwin/x64` |
+| [last30days-core-darwin-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-darwin-arm64) | 2.0 MiB | `native/darwin/arm64` |
+| [last30days-core-linux-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-linux-amd64) | 2.5 MiB | `native/linux/x64` |
+| [last30days-core-linux-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-linux-arm64) | 2.1 MiB | `native/linux/arm64` |
+| [last30days-core-SHA256SUMS.txt](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-SHA256SUMS.txt) | 478 B | `other` |
+| [last30days-core-windows-amd64.exe](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-windows-amd64.exe) | 2.3 MiB | `native/win/x64` |
+| [last30days-pp-mcp-darwin-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-pp-mcp-darwin-amd64.mcpb) | 6.3 MiB | `native/darwin/x64` |
+| [last30days-pp-mcp-darwin-arm64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-pp-mcp-darwin-arm64.mcpb) | 6.0 MiB | `native/darwin/arm64` |
+| [last30days-pp-mcp-linux-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-pp-mcp-linux-amd64.mcpb) | 6.2 MiB | `native/linux/x64` |
+| [last30days.skill](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days.skill) | 1.5 MiB | `other` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ last30days-skill 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:59:13Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:39:47Z._
