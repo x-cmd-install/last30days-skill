@@ -14,25 +14,25 @@ x install last30days-skill
 
 ## Code insight
 
-Total: **331,684** lines of code across **738** files in the top 5 languages.
+Total: **335,222** lines of code across **746** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 274,507 | 12,590 | 44,010 | 617 |
-| Json | 41,018 | 0 | 0 | 62 |
+| Python | 276,965 | 12,686 | 44,527 | 619 |
+| Json | 42,093 | 0 | 0 | 68 |
 | Go | 6,381 | 432 | 536 | 36 |
 | Rust | 4,259 | 44 | 344 | 11 |
 | JavaScript | 3,199 | 79 | 43 | 12 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.7 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -41,43 +41,43 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.9.0` (2026-12-02)
-- **Last commit**: 2026-12-07
+- **Latest**: `v4.10.0` (2026-12-10)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 82,627 · **Forks**: 7,502 · **Open issues**: 372 · **Contributors**: 212
+- **Stars**: 83,105 · **Forks**: 7,546 · **Open issues**: 373 · **Contributors**: 212
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 998 · **Open PRs**: 76 · **Closed issues**: 335 · **Open issues**: 37 · **Commits**: 1722
+- **Releases**: 91 · **Merged PRs**: 1003 · **Open PRs**: 78 · **Closed issues**: 335 · **Open issues**: 38 · **Commits**: 1727
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 34 | 273 | 72 | 48 | 33 | 242 |
-| last60d | 2026-10-10 | 40 | 372 | 75 | 66 | 35 | 358 |
-| 90d | 2026-09-10 | 45 | 462 | 76 | 79 | 35 | 475 |
-| last180d | 2026-06-12 | 76 | 779 | 76 | 195 | 37 | 950 |
-| 360d | 2025-12-14 | 90 | 997 | 76 | 335 | 37 | 1490 |
-| last720d | 2024-12-19 | 90 | 997 | 76 | 335 | 37 | 1722 |
+| 30d | 2026-11-10 | 34 | 266 | 74 | 48 | 34 | 247 |
+| last60d | 2026-10-11 | 41 | 358 | 77 | 65 | 36 | 363 |
+| 90d | 2026-09-11 | 46 | 465 | 78 | 79 | 36 | 480 |
+| last180d | 2026-06-13 | 77 | 781 | 78 | 194 | 38 | 955 |
+| 360d | 2025-12-15 | 91 | 1002 | 78 | 335 | 38 | 1495 |
+| last720d | 2024-12-20 | 91 | 1002 | 78 | 335 | 38 | 1727 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [last30days-core-darwin-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-darwin-amd64) | 2.2 MiB | `native/darwin/x64` |
-| [last30days-core-darwin-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-darwin-arm64) | 2.0 MiB | `native/darwin/arm64` |
-| [last30days-core-linux-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-linux-amd64) | 2.5 MiB | `native/linux/x64` |
-| [last30days-core-linux-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-linux-arm64) | 2.1 MiB | `native/linux/arm64` |
-| [last30days-core-SHA256SUMS.txt](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-SHA256SUMS.txt) | 478 B | `other` |
-| [last30days-core-windows-amd64.exe](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-core-windows-amd64.exe) | 2.3 MiB | `native/win/x64` |
-| [last30days-pp-mcp-darwin-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-pp-mcp-darwin-amd64.mcpb) | 6.3 MiB | `native/darwin/x64` |
-| [last30days-pp-mcp-darwin-arm64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-pp-mcp-darwin-arm64.mcpb) | 6.0 MiB | `native/darwin/arm64` |
-| [last30days-pp-mcp-linux-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days-pp-mcp-linux-amd64.mcpb) | 6.2 MiB | `native/linux/x64` |
-| [last30days.skill](https://github.com/mvanhorn/last30days-skill/releases/download/v4.9.0/last30days.skill) | 1.5 MiB | `other` |
+| [last30days-core-darwin-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-core-darwin-amd64) | 2.2 MiB | `native/darwin/x64` |
+| [last30days-core-darwin-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-core-darwin-arm64) | 2.0 MiB | `native/darwin/arm64` |
+| [last30days-core-linux-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-core-linux-amd64) | 2.5 MiB | `native/linux/x64` |
+| [last30days-core-linux-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-core-linux-arm64) | 2.1 MiB | `native/linux/arm64` |
+| [last30days-core-SHA256SUMS.txt](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-core-SHA256SUMS.txt) | 478 B | `other` |
+| [last30days-core-windows-amd64.exe](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-core-windows-amd64.exe) | 2.3 MiB | `native/win/x64` |
+| [last30days-pp-mcp-darwin-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-pp-mcp-darwin-amd64.mcpb) | 6.3 MiB | `native/darwin/x64` |
+| [last30days-pp-mcp-darwin-arm64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-pp-mcp-darwin-arm64.mcpb) | 6.1 MiB | `native/darwin/arm64` |
+| [last30days-pp-mcp-linux-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days-pp-mcp-linux-amd64.mcpb) | 6.2 MiB | `native/linux/x64` |
+| [last30days.skill](https://github.com/mvanhorn/last30days-skill/releases/download/v4.10.0/last30days.skill) | 1.6 MiB | `other` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for last30days-skill lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:41:01Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:43:34Z._
