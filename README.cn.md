@@ -14,23 +14,23 @@ x install last30days-skill
 
 ## 代码洞察
 
-合计: **359,512** 行代码（覆盖前 5 种语言、共 **815** 个文件）。
+合计: **359,784** 行代码（覆盖前 5 种语言、共 **816** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 298,758 | 6,807 | 48,050 | 662 |
+| Python | 298,857 | 6,804 | 48,067 | 662 |
 | Json | 43,800 | 0 | 0 | 91 |
 | Go | 6,632 | 444 | 558 | 37 |
-| Rust | 4,819 | 56 | 389 | 13 |
+| Rust | 4,992 | 56 | 404 | 14 |
 | JavaScript | 3,199 | 79 | 43 | 12 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.9 / 10**
+总评分: **7 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Code-Review** (1/10) — Found 3/26 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -41,43 +41,43 @@ x install last30days-skill
 
 ## 发布
 
-- **最新版本**: `v5.1.0` (2026-12-19)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v5.1.2` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 86,257 · **Fork**: 7,827 · **开放 issue**: 383 · **贡献者**: 241
+- **Star**: 86,593 · **Fork**: 7,706 · **开放 issue**: 384 · **贡献者**: 243
 
 ## 累计统计
 
-- **发布数**: 94 · **已合并 PR**: 1170 · **开放 PR**: 18 · **已关闭 issue**: 378 · **开放 issue**: 5 · **提交数**: 1892
+- **发布数**: 96 · **已合并 PR**: 1179 · **开放 PR**: 16 · **已关闭 issue**: 379 · **开放 issue**: 5 · **提交数**: 1901
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 10 | 302 | 17 | 75 | 3 | 243 |
-| last60d | 2026-10-22 | 41 | 484 | 18 | 97 | 3 | 470 |
-| 90d | 2026-09-22 | 48 | 608 | 18 | 118 | 4 | 623 |
-| last180d | 2026-06-24 | 79 | 872 | 18 | 214 | 5 | 916 |
-| 360d | 2025-12-26 | 94 | 1169 | 18 | 378 | 5 | 1660 |
-| last720d | 2024-12-31 | 94 | 1169 | 18 | 378 | 5 | 1892 |
+| 30d | 2026-11-22 | 11 | 305 | 15 | 75 | 3 | 252 |
+| last60d | 2026-10-23 | 41 | 490 | 16 | 98 | 3 | 479 |
+| 90d | 2026-09-23 | 50 | 609 | 16 | 117 | 4 | 632 |
+| last180d | 2026-06-25 | 81 | 864 | 16 | 212 | 5 | 925 |
+| 360d | 2025-12-27 | 96 | 1178 | 16 | 379 | 5 | 1669 |
+| last720d | 2025-01-01 | 96 | 1178 | 16 | 379 | 5 | 1901 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [last30days-core-darwin-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-darwin-amd64) | 2.2 MiB | `native/darwin/x64` |
-| [last30days-core-darwin-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-darwin-arm64) | 2.0 MiB | `native/darwin/arm64` |
-| [last30days-core-linux-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-linux-amd64) | 2.5 MiB | `native/linux/x64` |
-| [last30days-core-linux-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-linux-arm64) | 2.1 MiB | `native/linux/arm64` |
-| [last30days-core-SHA256SUMS.txt](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-SHA256SUMS.txt) | 478 B | `other` |
-| [last30days-core-windows-amd64.exe](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-core-windows-amd64.exe) | 2.3 MiB | `native/win/x64` |
-| [last30days-pp-mcp-darwin-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-pp-mcp-darwin-amd64.mcpb) | 6.3 MiB | `native/darwin/x64` |
-| [last30days-pp-mcp-darwin-arm64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-pp-mcp-darwin-arm64.mcpb) | 6.0 MiB | `native/darwin/arm64` |
-| [last30days-pp-mcp-linux-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days-pp-mcp-linux-amd64.mcpb) | 6.2 MiB | `native/linux/x64` |
-| [last30days.skill](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.0/last30days.skill) | 1.5 MiB | `other` |
+| [last30days-core-darwin-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-darwin-amd64) | 2.2 MiB | `native/darwin/x64` |
+| [last30days-core-darwin-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-darwin-arm64) | 2.0 MiB | `native/darwin/arm64` |
+| [last30days-core-linux-amd64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-linux-amd64) | 2.5 MiB | `native/linux/x64` |
+| [last30days-core-linux-arm64](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-linux-arm64) | 2.1 MiB | `native/linux/arm64` |
+| [last30days-core-SHA256SUMS.txt](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-SHA256SUMS.txt) | 478 B | `other` |
+| [last30days-core-windows-amd64.exe](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-windows-amd64.exe) | 2.3 MiB | `native/win/x64` |
+| [last30days-pp-mcp-darwin-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-pp-mcp-darwin-amd64.mcpb) | 6.3 MiB | `native/darwin/x64` |
+| [last30days-pp-mcp-darwin-arm64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-pp-mcp-darwin-arm64.mcpb) | 6.1 MiB | `native/darwin/arm64` |
+| [last30days-pp-mcp-linux-amd64.mcpb](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-pp-mcp-linux-amd64.mcpb) | 6.2 MiB | `native/linux/x64` |
+| [last30days.skill](https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days.skill) | 1.5 MiB | `other` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ last30days-skill 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:23:00Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:50:28Z._
