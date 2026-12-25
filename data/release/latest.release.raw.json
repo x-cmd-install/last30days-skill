@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2278344,
       "digest": "sha256:4866bbbd0c3fe014feb4f87d7fdf06cab868a98eeb327479899c149b58c5572a",
-      "download_count": 109,
+      "download_count": 145,
       "created_at": "2026-12-21T14:23:17Z",
       "updated_at": "2026-12-21T14:23:17Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2145504,
       "digest": "sha256:0d94f35c71b3c0d9b37ff8a5fc79090091796c4ac00e8257e4a2b19e40b36790",
-      "download_count": 1267,
+      "download_count": 1651,
       "created_at": "2026-12-21T14:23:17Z",
       "updated_at": "2026-12-21T14:23:18Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2672720,
       "digest": "sha256:dffa58e7364d23268a8def14754471ffd39d2e6e58e7f61b00c289c8b3d4944a",
-      "download_count": 2904,
+      "download_count": 4229,
       "created_at": "2026-12-21T14:23:17Z",
       "updated_at": "2026-12-21T14:23:18Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-linux-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2233888,
       "digest": "sha256:08f7c1e44da593d28885d7b34f094fcd59664a269542654d86d3cdc13262f3ae",
-      "download_count": 89,
+      "download_count": 133,
       "created_at": "2026-12-21T14:23:18Z",
       "updated_at": "2026-12-21T14:23:18Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-linux-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 478,
       "digest": "sha256:99b29d4ebe66f29d0d2d532e5d0bcbc74b02340920cfcfb7229bf3cf94f13ed1",
-      "download_count": 5980,
+      "download_count": 8315,
       "created_at": "2026-12-21T14:23:16Z",
       "updated_at": "2026-12-21T14:23:16Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-SHA256SUMS.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2449408,
       "digest": "sha256:3802a6e7e8a3193136cbf25f6831b93fe40109654c03ce5193c8acd4747bbfa8",
-      "download_count": 1781,
+      "download_count": 2388,
       "created_at": "2026-12-21T14:23:18Z",
       "updated_at": "2026-12-21T14:23:19Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-core-windows-amd64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6655505,
       "digest": "sha256:256bcf232b8e00584a9cb70fe2317afa2dbb8273fc51e0e944723a742e711f55",
-      "download_count": 38,
+      "download_count": 50,
       "created_at": "2026-12-21T14:23:16Z",
       "updated_at": "2026-12-21T14:23:17Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-pp-mcp-darwin-amd64.mcpb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6367958,
       "digest": "sha256:af753cbf11b888c01da542888c87b8dc067e67e78a157b255a00b03e2170954f",
-      "download_count": 48,
+      "download_count": 64,
       "created_at": "2026-12-21T14:23:16Z",
       "updated_at": "2026-12-21T14:23:17Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-pp-mcp-darwin-arm64.mcpb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6509579,
       "digest": "sha256:f410f29acc10441748f1ab2605fe7b0ab53808591d7daab3b7aff84ad4b4a968",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-21T14:23:16Z",
       "updated_at": "2026-12-21T14:23:17Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days-pp-mcp-linux-amd64.mcpb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1570332,
       "digest": "sha256:ff4002eaf57ed8d6d5c1822abd95792cc71b52ef6bfba28e9e772d372f435ba3",
-      "download_count": 803,
+      "download_count": 1096,
       "created_at": "2026-12-21T14:23:16Z",
       "updated_at": "2026-12-21T14:23:16Z",
       "browser_download_url": "https://github.com/mvanhorn/last30days-skill/releases/download/v5.1.2/last30days.skill"
